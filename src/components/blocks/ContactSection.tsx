@@ -101,10 +101,13 @@ export async function ContactSection({
           <div className="relative rounded-[2rem] bg-white p-6 shadow-lift ring-1 ring-line/60 sm:p-10">
             {formHeading && <h2 className="mb-6 text-2xl font-semibold sm:text-3xl">{formHeading}</h2>}
             {partner ? (
-              <PartnerForm />
+              <PartnerForm whatsapp={settings?.whatsapp} />
             ) : (
               <Suspense fallback={<div className="h-[560px] animate-pulse rounded-xl bg-cream" />}>
-                <InquiryForm products={products.map((p) => ({ slug: p.slug, title: p.title }))} />
+                <InquiryForm
+                  products={products.map((p) => ({ slug: p.slug, title: p.title }))}
+                  whatsapp={settings?.whatsapp}
+                />
               </Suspense>
             )}
           </div>

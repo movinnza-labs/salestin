@@ -1,50 +1,54 @@
 'use client'
 
-import { AlertCircle, CheckCircle2, Loader2, Send } from 'lucide-react'
-import { useActionState, useEffect, useRef } from 'react'
+import { AlertCircle, CheckCircle2, MessageCircle } from 'lucide-react'
+import { useEffect, useRef } from 'react'
 
-import { submitPartnerEnquiry } from '@/app/(frontend)/actions'
 import { buttonClass } from '@/components/ui/CMSLink'
 import { cn } from '@/lib/cn'
-import type { PartnerField, PartnerState } from '@/lib/validation/inquiry'
+import { type PartnerField, partnerSchema } from '@/lib/validation/inquiry'
 
 import { Field, inputClass } from './InquiryForm'
+import { lines, useWhatsAppForm } from './useWhatsAppForm'
+
+const FIELDS: PartnerField[] = ['name', 'email', 'phone', 'businessName', 'city', 'partnerType', 'message']
 
 /** B2B enquiry form for salons and distributors (Salon Partner page). */
-export function PartnerForm() {
-  const [state, action, pending] = useActionState<PartnerState, FormData>(submitPartnerEnquiry, { status: 'idle' })
-  const mountedAt = useRef(0)
+export function PartnerForm({ whatsapp }: { whatsapp?: string | null }) {
   const statusRef = useRef<HTMLDivElement>(null)
-  const formRef = useRef<HTMLFormElement>(null)
+  const { state, onSubmit, errors, values, key } = useWhatsAppForm({
+    fields: FIELDS,
+    schema: partnerSchema,
+    whatsapp,
+    message: (d) =>
+      [
+        `Hello SELESTIN Professional, I would like to become a ${d.partnerType === 'distributor' ? 'distributor' : 'salon'} partner.`,
+        lines([
+          ['Name', d.name],
+          ['Salon / business', d.businessName],
+          ['Phone / WhatsApp', d.phone],
+          ['Email', d.email],
+          ['City', d.city],
+        ]),
+        d.message,
+      ]
+        .filter(Boolean)
+        .join('\n\n'),
+  })
 
   useEffect(() => {
-    mountedAt.current = Date.now()
-  }, [])
-
-  useEffect(() => {
-    if (state.status === 'idle') return
-    statusRef.current?.focus()
-    if (state.status === 'success') formRef.current?.reset()
+    if (state.status !== 'idle') statusRef.current?.focus()
   }, [state])
 
-  const errors = state.status === 'error' ? (state.fieldErrors ?? {}) : {}
-  const values = state.status === 'error' ? (state.values ?? {}) : {}
   const a11y = (name: PartnerField) => ({
     id: `inq-${name}`,
     name,
     'aria-invalid': errors[name] ? true : undefined,
     'aria-describedby': errors[name] ? `inq-${name}-error` : undefined,
   })
-  // remount fields with the submitted values after a failed attempt
-  const key = state.status === 'error' ? JSON.stringify(values) : state.status
 
   return (
     <form
-      ref={formRef}
-      action={(formData) => {
-        formData.set('startedAt', String(mountedAt.current))
-        action(formData)
-      }}
+      onSubmit={onSubmit}
       noValidate
       className="space-y-5"
       key={key}
@@ -128,16 +132,11 @@ export function PartnerForm() {
         />
       </Field>
 
-      {/* spam protection: humans never see or fill this */}
-      <div aria-hidden className="absolute -left-[9999px] h-px w-px overflow-hidden">
-        <label htmlFor="partner-website">Leave this field empty</label>
-        <input id="partner-website" name="website" type="text" tabIndex={-1} autoComplete="off" defaultValue="" />
-      </div>
-
-      <button type="submit" disabled={pending} className={buttonClass('primary', 'w-full disabled:cursor-wait disabled:opacity-70 sm:w-auto')}>
-        {pending ? <Loader2 className="size-4 animate-spin" aria-hidden /> : <Send className="size-4" aria-hidden />}
-        {pending ? 'Sending…' : 'Send partner enquiry'}
+      <button type="submit" className={buttonClass('primary', 'w-full sm:w-auto')}>
+        <MessageCircle className="size-4" aria-hidden />
+        Send partner enquiry on WhatsApp
       </button>
+      <p className="text-xs text-muted">WhatsApp opens with your enquiry written out; press Send there to reach our team.</p>
     </form>
   )
 }

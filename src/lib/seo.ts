@@ -3,7 +3,8 @@ import type { Metadata } from 'next'
 import { getGlobal } from './content'
 import { asMedia, type MediaRef } from './media'
 
-export const siteUrl = (process.env.NEXT_PUBLIC_SERVER_URL || 'http://localhost:3000').replace(/\/$/, '')
+// The live domain by default; NEXT_PUBLIC_SERVER_URL can override it (e.g. http://localhost:3000).
+export const siteUrl = (process.env.NEXT_PUBLIC_SERVER_URL || 'https://selestinprofessional.com').replace(/\/$/, '')
 
 type MetaFields = {
   title?: string | null

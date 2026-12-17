@@ -1,14 +1,18 @@
 'use client'
 
-import { AlertCircle, CheckCircle2, Loader2, Send } from 'lucide-react'
+import { AlertCircle, CheckCircle2, MessageCircle } from 'lucide-react'
 import Link from 'next/link'
 import { useSearchParams } from 'next/navigation'
-import { useActionState, useEffect, useRef } from 'react'
+import { useEffect, useRef } from 'react'
 
-import { submitInquiry } from '@/app/(frontend)/actions'
 import { buttonClass } from '@/components/ui/CMSLink'
 import { cn } from '@/lib/cn'
-import type { InquiryField, InquiryState } from '@/lib/validation/inquiry'
+import { type InquiryField, inquirySchema } from '@/lib/validation/inquiry'
+
+import { lines, useWhatsAppForm } from './useWhatsAppForm'
+
+const FIELDS: InquiryField[] = ['name', 'email', 'phone', 'businessName', 'city', 'enquiryType', 'product', 'message']
+const ENQUIRY_TYPES: Record<string, string> = { product: 'Product information', other: 'Other', partnership: 'Salon partnership' }
 
 type ProductOption = { slug: string; title: string }
 
@@ -44,43 +48,44 @@ export function Field({
   )
 }
 
-export function InquiryForm({ products }: { products: ProductOption[] }) {
-  const [state, action, pending] = useActionState<InquiryState, FormData>(submitInquiry, { status: 'idle' })
+/** Customer enquiry form (Contact page): opens WhatsApp with the enquiry written out. */
+export function InquiryForm({ products, whatsapp }: { products: ProductOption[]; whatsapp?: string | null }) {
   const params = useSearchParams()
   const preselected = params.get('product') ?? ''
-  const mountedAt = useRef(0)
   const statusRef = useRef<HTMLDivElement>(null)
-  const formRef = useRef<HTMLFormElement>(null)
+  const { state, onSubmit, errors, values, key } = useWhatsAppForm({
+    fields: FIELDS,
+    schema: inquirySchema,
+    whatsapp,
+    message: (d) =>
+      [
+        'Hello SELESTIN Professional, I have an enquiry.',
+        lines([
+          ['Name', d.name],
+          ['Email', d.email],
+          ['Phone', d.phone],
+          ['Salon / business', d.businessName],
+          ['City', d.city],
+          ['Enquiry type', ENQUIRY_TYPES[d.enquiryType]],
+          ['Product', products.find((p) => p.slug === d.product)?.title],
+        ]),
+        d.message,
+      ].join('\n\n'),
+  })
 
   useEffect(() => {
-    mountedAt.current = Date.now()
-  }, [])
-
-  useEffect(() => {
-    if (state.status === 'idle') return
-    statusRef.current?.focus()
-    if (state.status === 'success') formRef.current?.reset()
+    if (state.status !== 'idle') statusRef.current?.focus()
   }, [state])
 
-  const errors = state.status === 'error' ? (state.fieldErrors ?? {}) : {}
-  const values = state.status === 'error' ? (state.values ?? {}) : {}
   const a11y = (name: InquiryField) => ({
     id: `inq-${name}`,
     name,
     'aria-invalid': errors[name] ? true : undefined,
     'aria-describedby': errors[name] ? `inq-${name}-error` : undefined,
   })
-  // remount fields with the submitted values after a failed attempt
-  const key = state.status === 'error' ? JSON.stringify(values) : state.status
 
   return (
-    <form
-      ref={formRef}
-      action={(formData) => {
-        formData.set('startedAt', String(mountedAt.current))
-        action(formData)
-      }}
-      noValidate className="space-y-5" key={key}>
+    <form onSubmit={onSubmit} noValidate className="space-y-5" key={key}>
       <div ref={statusRef} tabIndex={-1} aria-live="polite" className="outline-none">
         {state.status === 'success' && (
           <p className="flex items-start gap-3 rounded-xl bg-emerald-50 p-4 text-sm text-emerald-900 ring-1 ring-emerald-200">
@@ -145,16 +150,11 @@ export function InquiryForm({ products }: { products: ProductOption[] }) {
         <textarea {...a11y('message')} rows={5} required maxLength={3000} defaultValue={values.message} className={cn(inputClass, 'resize-y')} />
       </Field>
 
-      {/* spam protection: humans never see or fill this */}
-      <div aria-hidden className="absolute -left-[9999px] h-px w-px overflow-hidden">
-        <label htmlFor="inq-website">Leave this field empty</label>
-        <input id="inq-website" name="website" type="text" tabIndex={-1} autoComplete="off" defaultValue="" />
-      </div>
-
-      <button type="submit" disabled={pending} className={buttonClass('primary', 'w-full disabled:cursor-wait disabled:opacity-70 sm:w-auto')}>
-        {pending ? <Loader2 className="size-4 animate-spin" aria-hidden /> : <Send className="size-4" aria-hidden />}
-        {pending ? 'Sending…' : 'Send enquiry'}
+      <button type="submit" className={buttonClass('primary', 'w-full sm:w-auto')}>
+        <MessageCircle className="size-4" aria-hidden />
+        Send enquiry on WhatsApp
       </button>
+      <p className="text-xs text-muted">WhatsApp opens with your enquiry written out; press Send there to reach our team.</p>
     </form>
   )
 }

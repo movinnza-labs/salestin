@@ -3,13 +3,14 @@
 Marketing and catalogue website for **SELESTIN Professional** (Xplore Beauty Wellness LLP), built with
 **Next.js 16 (App Router)**. There is no CMS, admin panel or database: all pages, products, ranges, banners, blog
 posts, navigation, footer and company details live in JSON files in `src/content/`, and every page is built ahead of
-time. Customer and salon/distributor enquiries are validated on the server and **emailed** to the company.
+time. Customer and salon/distributor enquiries open **WhatsApp** with the enquiry written out, so the site needs
+no server-side email or environment variables.
 
 | | |
 |---|---|
 | Frontend | Next.js 16, React 19, TypeScript, Tailwind CSS 4, Lucide icons |
 | Content | JSON files in `src/content/`, images and video in `public/media/` |
-| Forms | Server actions + Zod validation, honeypot / time-trap / rate-limit spam protection, email via nodemailer |
+| Forms | Zod validation in the browser, then WhatsApp opens with the enquiry (no server, no email setup) |
 | SEO | Per-page meta + Open Graph, canonical URLs, `sitemap.xml`, `robots.txt`, Organization / Breadcrumb / Product / BlogPosting JSON-LD |
 | Analytics | Google Analytics 4 and Search Console verification, set in `src/content/site-settings.json` |
 
@@ -28,12 +29,11 @@ cp .env.example .env     # then fill in the values (see below)
 pnpm dev                 # http://localhost:3000
 ```
 
-| Variable | Required | Purpose |
-|---|---|---|
-| `NEXT_PUBLIC_SERVER_URL` | yes | Public site URL, no trailing slash. Used for canonical URLs, sitemap, Open Graph images. |
-| `SMTP_HOST`, `SMTP_PORT`, `SMTP_USER`, `SMTP_PASS`, `SMTP_FROM_ADDRESS`, `SMTP_FROM_NAME` | in production | Delivers the enquiry emails (see §4). |
+**No environment variables are required.** One is optional:
 
-`.env` is git-ignored. Never commit real credentials; `.env.example` holds placeholders only.
+| Variable | Default | Purpose |
+|---|---|---|
+| `NEXT_PUBLIC_SERVER_URL` | `https://selestinprofessional.com` | The site's own address for canonical URLs, `sitemap.xml` and social-share images. Set `http://localhost:3000` in a local `.env`. |
 
 Quality checks: `pnpm typecheck`, `pnpm lint`, `pnpm build`.
 
@@ -112,7 +112,7 @@ Next.js **standalone** server in the image, non-root user, `MALLOC_ARENA_MAX=2`.
 `/robots.txt`, sleep off.
 
 1. Create a Railway project with one service from this GitHub repo (no database or volume needed).
-2. Variables: `NEXT_PUBLIC_SERVER_URL` (`https://selestinprofessional.com`) and the `SMTP_*` values.
+2. Variables: none required (`NEXT_PUBLIC_SERVER_URL` only if the site is not at `https://selestinprofessional.com`).
 3. Deploy, then connect the domain under **Networking → Custom domain** and submit `/sitemap.xml` in Search Console.
 4. Settings: usage alert just above a normal month (no low hard limit), PR environments off. Watch
    **Metrics → Memory** for a day or two after deploying.
@@ -124,8 +124,8 @@ Next.js **standalone** server in the image, non-root user, `MALLOC_ARENA_MAX=2`.
    `movinnza-labs/salestin`, branch `nextjs-only` (or `main` once it is updated).
 2. Build settings: framework **Next.js**, Node **22.x**, build command `npm run build`, start command
    `npm run start`, output directory `.next` (Hostinger detects pnpm from the lockfile).
-3. Environment variables: `NEXT_PUBLIC_SERVER_URL` (the site URL, no trailing slash), the `SMTP_*` values, and
-   optionally `MALLOC_ARENA_MAX=2`.
+3. Environment variables: none required. Optional: `MALLOC_ARENA_MAX=2`, and `NEXT_PUBLIC_SERVER_URL` only if
+   the site is served from an address other than `https://selestinprofessional.com`.
 4. Deploy, then connect the domain and turn on SSL in hPanel.
 
 Hostinger copies the app folder, which breaks pnpm's usual symlinked `node_modules`; `nodeLinker: hoisted`
@@ -146,18 +146,17 @@ pnpm start          # PORT defaults to 3000
 
 ---
 
-## 4. Enquiry forms & email
+## 4. Enquiry forms (WhatsApp)
 
 - **Customer form** (Contact page): name*, email*, phone, salon/business, city, enquiry type*, product, message*.
   `/contact?product=<slug>` preselects a product (used by every "Enquire" button).
 - **Salon / distributor form** (Salon Partner page): salon or distributor*, name*, business name*, phone/WhatsApp*,
   email*, city*, message.
-- Validation runs on the server (Zod, `src/lib/validation/inquiry.ts`); errors are shown per field.
-- Spam protection: hidden honeypot field, minimum fill time, 5 submissions / 10 min per IP.
-- Each enquiry is **emailed** to `enquiryNotificationEmail` in `site-settings.json` (falls back to `email`), with the
-  sender as reply-to. **Enquiries are not stored anywhere else**: a success message is only shown after the SMTP
-  server accepted the email. Without `SMTP_HOST`, development prints the enquiry in the terminal; production shows
-  an error asking visitors to phone, WhatsApp or email instead.
+- Fields are validated in the browser (Zod, `src/lib/validation/inquiry.ts`); errors are shown per field.
+- On submit, WhatsApp opens (app on phones, WhatsApp Web on computers) with the whole enquiry written out to the
+  number in `whatsapp` in `site-settings.json`; the visitor presses Send. Nothing is sent or stored by the website
+  itself, so enquiries arrive only when the visitor sends the WhatsApp message.
+- The same number powers the WhatsApp buttons on product pages, the contact details and the footer.
 
 ---
 
