@@ -1,0 +1,99 @@
+[
+  {
+    "id": 1,
+    "placement": "hero",
+    "sortOrder": 1,
+    "image": "hero-models.jpg",
+    "imagePosition": "top",
+    "eyebrow": "SELESTIN Professional",
+    "heading": "Where Luxury Meets Science.",
+    "headingAccent": "Where Beauty Begins.",
+    "text": "Luxury in Every Strand. Inspiration in Every Innovation.",
+    "primaryCta": {
+      "type": "custom",
+      "url": "/shop",
+      "label": "Shop the range"
+    },
+    "secondaryCta": {
+      "type": "internal",
+      "reference": {
+        "relationTo": "pages",
+        "value": "salon-partner"
+      },
+      "label": "Become a salon partner"
+    },
+    "active": true,
+    "updatedAt": "2026-11-04T06:42:57.857Z"
+  },
+  {
+    "id": 2,
+    "placement": "hero",
+    "sortOrder": 2,
+    "image": "smoothing-mask-model.jpg",
+    "imagePosition": "top",
+    "eyebrow": "Nano Silk Arginina",
+    "heading": "Smooth & Shiny",
+    "headingAccent": "Hair, Every Day",
+    "text": "Smoother. Shinier. Stronger.",
+    "primaryCta": {
+      "type": "internal",
+      "reference": {
+        "relationTo": "ranges",
+        "value": "nano-silk-arginina"
+      },
+      "label": "Discover the range"
+    },
+    "secondaryCta": {
+      "type": "internal"
+    },
+    "active": true,
+    "updatedAt": "2026-11-04T06:42:57.963Z"
+  },
+  {
+    "id": 3,
+    "placement": "hero",
+    "sortOrder": 3,
+    "image": "argan-serum.jpg",
+    "imagePosition": "center",
+    "eyebrow": "Luminous smoothening oil",
+    "heading": "Morocco Argan Serum",
+    "text": "For all hair types.",
+    "primaryCta": {
+      "type": "internal",
+      "reference": {
+        "relationTo": "products",
+        "value": "morocco-argan-serum"
+      },
+      "label": "Discover the serum"
+    },
+    "secondaryCta": {
+      "type": "internal"
+    },
+    "active": true,
+    "updatedAt": "2026-11-04T06:42:58.046Z"
+  },
+  {
+    "id": 4,
+    "placement": "hero",
+    "sortOrder": 4,
+    "image": "wax-korean-glass.jpg",
+    "imagePosition": "top",
+    "eyebrow": "Professional at Luxury Touch",
+    "heading": "Premium Wax",
+    "headingAccent": "For Smooth Perfection",
+    "text": "Luxury Smooth — Silky • Gentle • Effective.",
+    "primaryCta": {
+      "type": "internal",
+      "reference": {
+        "relationTo": "ranges",
+        "value": "premium-wax"
+      },
+      "label": "Explore premium wax"
+    },
+    "secondaryCta": {
+      "type": "internal"
+    },
+    "active": true,
+    "updatedAt": "2026-11-04T06:42:58.133Z"
+  }
+]

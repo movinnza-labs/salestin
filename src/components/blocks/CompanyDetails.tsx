@@ -3,8 +3,8 @@ import { Globe, Mail, MapPin, Phone } from 'lucide-react'
 import { RichText } from '@/components/ui/RichText'
 import { Section } from '@/components/ui/Section'
 import { SectionHeading } from '@/components/ui/SectionHeading'
-import { getGlobal } from '@/lib/payload'
-import type { CompanyDetailsBlock } from '@/payload-types'
+import { getGlobal } from '@/lib/content'
+import type { CompanyDetailsBlock } from '@/content/types'
 
 /** Intro text plus the company's legal name and contact details from Site settings. */
 export async function CompanyDetails({ eyebrow, heading, headingAccent, intro, body, background }: CompanyDetailsBlock) {

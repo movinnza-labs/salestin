@@ -1,15 +1,14 @@
 import { notFound } from 'next/navigation'
 
 import { BlogList, blogPageHref } from '@/components/BlogList'
+import { getPosts } from '@/lib/content'
 import { buildMetadata } from '@/lib/seo'
-
-// publishing refreshes pages at once (src/hooks/revalidate.ts); this is only a daily safety net
-export const revalidate = 86400
 
 type Props = { params: Promise<{ page: string }> }
 
-// rendered on first visit, then cached like the other pages
-export const generateStaticParams = () => []
+// pages 2, 3… (page 1 is /blog)
+export const generateStaticParams = () =>
+  Array.from({ length: getPosts().totalPages - 1 }, (_, i) => ({ page: String(i + 2) }))
 
 const pageNumber = (value: string) => (/^[2-9]$|^[1-9]d+$/.test(value) ? Number(value) : null)
 

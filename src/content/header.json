@@ -1,0 +1,160 @@
+{
+  "announcement": "SELESTIN Professional — Where Luxury Meets Science. Where Beauty Begins.",
+  "navItems": [
+    {
+      "subLinks": [],
+      "link": {
+        "type": "internal",
+        "reference": {
+          "relationTo": "pages",
+          "value": "home"
+        },
+        "label": "Home"
+      }
+    },
+    {
+      "subLinks": [],
+      "link": {
+        "type": "internal",
+        "reference": {
+          "relationTo": "pages",
+          "value": "about-us"
+        },
+        "label": "About Us"
+      }
+    },
+    {
+      "subLinks": [],
+      "link": {
+        "type": "custom",
+        "reference": {
+          "relationTo": "product-categories",
+          "value": "hair-care"
+        },
+        "url": "/shop",
+        "label": "Shop"
+      }
+    },
+    {
+      "subLinks": [
+        {
+          "link": {
+            "type": "internal",
+            "reference": {
+              "relationTo": "ranges",
+              "value": "nano-silk-arginina"
+            },
+            "label": "Nano Silk Arginina"
+          }
+        },
+        {
+          "link": {
+            "type": "internal",
+            "reference": {
+              "relationTo": "ranges",
+              "value": "keratin-shine-bond"
+            },
+            "label": "Keratin Shine Bond"
+          }
+        },
+        {
+          "link": {
+            "type": "internal",
+            "reference": {
+              "relationTo": "ranges",
+              "value": "morocco-argan-serum"
+            },
+            "label": "Morocco Argan Serum"
+          }
+        },
+        {
+          "link": {
+            "type": "internal",
+            "reference": {
+              "relationTo": "ranges",
+              "value": "skincare"
+            },
+            "label": "Skincare"
+          }
+        },
+        {
+          "link": {
+            "type": "internal",
+            "reference": {
+              "relationTo": "ranges",
+              "value": "premium-wax"
+            },
+            "label": "Premium Wax"
+          }
+        },
+        {
+          "link": {
+            "type": "internal",
+            "reference": {
+              "relationTo": "ranges",
+              "value": "brazilian-pro-liss"
+            },
+            "label": "Brazilian Pro Liss"
+          }
+        },
+        {
+          "link": {
+            "type": "internal",
+            "reference": {
+              "relationTo": "ranges",
+              "value": "blonde-elevation"
+            },
+            "label": "Blonde Elevation"
+          }
+        }
+      ],
+      "link": {
+        "type": "custom",
+        "reference": {
+          "relationTo": "product-categories",
+          "value": "skin-care"
+        },
+        "url": "/shop",
+        "label": "Ranges"
+      }
+    },
+    {
+      "subLinks": [],
+      "link": {
+        "type": "internal",
+        "reference": {
+          "relationTo": "pages",
+          "value": "salon-partner"
+        },
+        "label": "Salon Partner"
+      }
+    },
+    {
+      "subLinks": [],
+      "link": {
+        "type": "custom",
+        "url": "/blog",
+        "label": "Blog"
+      }
+    },
+    {
+      "subLinks": [],
+      "link": {
+        "type": "internal",
+        "reference": {
+          "relationTo": "pages",
+          "value": "contact"
+        },
+        "label": "Contact"
+      }
+    }
+  ],
+  "cta": {
+    "type": "internal",
+    "reference": {
+      "relationTo": "pages",
+      "value": "salon-partner"
+    },
+    "label": "Become a partner"
+  }
+}

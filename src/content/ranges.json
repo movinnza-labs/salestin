@@ -1,0 +1,407 @@
+[
+  {
+    "id": 1,
+    "title": "Nano Silk Arginina",
+    "tagline": "Professional salon system",
+    "summary": "A professional salon system with Nano Silk and Arginia Protein: cleanse, treat, and prolong smooth, shiny results.",
+    "story": {
+      "root": {
+        "type": "root",
+        "format": "",
+        "indent": 0,
+        "version": 1,
+        "children": [
+          {
+            "type": "paragraph",
+            "format": "",
+            "indent": 0,
+            "version": 1,
+            "children": [
+              {
+                "mode": "normal",
+                "text": "Nano Silk Arginina is the SELESTIN Professional salon system for smooth, strong and shiny hair.",
+                "type": "text",
+                "style": "",
+                "detail": 0,
+                "format": 0,
+                "version": 1
+              }
+            ],
+            "direction": "ltr",
+            "textFormat": 0
+          },
+          {
+            "type": "paragraph",
+            "format": "",
+            "indent": 0,
+            "version": 1,
+            "children": [
+              {
+                "mode": "normal",
+                "text": "It starts with the Pre Clarifying Shampoo, which removes buildup to prepare the hair for treatment. The Protein Hair Treatment, enriched with Nano Silk and Arginia Protein, repairs, strengthens and nourishes the hair from within. The Prolonger Shampoo and Prolonger Mask then maintain and extend the results.",
+                "type": "text",
+                "style": "",
+                "detail": 0,
+                "format": 0,
+                "version": 1
+              }
+            ],
+            "direction": "ltr",
+            "textFormat": 0
+          }
+        ],
+        "direction": "ltr"
+      }
+    },
+    "image": "range-nano-silk.jpg",
+    "audience": [
+      "salon"
+    ],
+    "meta": {},
+    "slug": "nano-silk-arginina",
+    "sortOrder": 1,
+    "updatedAt": "2026-11-04T06:42:51.397Z"
+  },
+  {
+    "id": 2,
+    "title": "Keratin Shine Bond",
+    "tagline": "Infused with Hydrolyzed Keratin",
+    "summary": "Shampoo and hair mask with Hydrolyzed Keratin to strengthen hair bonds, reduce breakage and enhance shine.",
+    "story": {
+      "root": {
+        "type": "root",
+        "format": "",
+        "indent": 0,
+        "version": 1,
+        "children": [
+          {
+            "type": "paragraph",
+            "format": "",
+            "indent": 0,
+            "version": 1,
+            "children": [
+              {
+                "mode": "normal",
+                "text": "Keratin Shine Bond is infused with Hydrolyzed Keratin, which restores elasticity, smooths frizz and strengthens strands.",
+                "type": "text",
+                "style": "",
+                "detail": 0,
+                "format": 0,
+                "version": 1
+              }
+            ],
+            "direction": "ltr",
+            "textFormat": 0
+          },
+          {
+            "type": "paragraph",
+            "format": "",
+            "indent": 0,
+            "version": 1,
+            "children": [
+              {
+                "mode": "normal",
+                "text": "The shampoo deeply cleanses while strengthening hair bonds; the hair mask gives intense nourishment and repair for smoothness and shine. Used in the salon and at home.",
+                "type": "text",
+                "style": "",
+                "detail": 0,
+                "format": 0,
+                "version": 1
+              }
+            ],
+            "direction": "ltr",
+            "textFormat": 0
+          }
+        ],
+        "direction": "ltr"
+      }
+    },
+    "image": "keratin-shine-bond.jpg",
+    "audience": [
+      "salon",
+      "home"
+    ],
+    "meta": {},
+    "slug": "keratin-shine-bond",
+    "sortOrder": 2,
+    "updatedAt": "2026-11-04T06:42:51.445Z"
+  },
+  {
+    "id": 3,
+    "title": "Morocco Argan Serum",
+    "tagline": "Luminous smoothening oil",
+    "summary": "Enriched with Moroccan Argan Oil to hydrate, reduce frizz, protect from heat and add brilliant shine.",
+    "story": {
+      "root": {
+        "type": "root",
+        "format": "",
+        "indent": 0,
+        "version": 1,
+        "children": [
+          {
+            "type": "paragraph",
+            "format": "",
+            "indent": 0,
+            "version": 1,
+            "children": [
+              {
+                "mode": "normal",
+                "text": "A luminous smoothening oil for all hair types, enriched with Moroccan Argan Oil.",
+                "type": "text",
+                "style": "",
+                "detail": 0,
+                "format": 0,
+                "version": 1
+              }
+            ],
+            "direction": "ltr",
+            "textFormat": 0
+          },
+          {
+            "type": "paragraph",
+            "format": "",
+            "indent": 0,
+            "version": 1,
+            "children": [
+              {
+                "mode": "normal",
+                "text": "It deeply hydrates, reduces frizz, protects from heat and adds brilliant shine: a finishing step in the salon and every day at home.",
+                "type": "text",
+                "style": "",
+                "detail": 0,
+                "format": 0,
+                "version": 1
+              }
+            ],
+            "direction": "ltr",
+            "textFormat": 0
+          }
+        ],
+        "direction": "ltr"
+      }
+    },
+    "image": "argan-serum.jpg",
+    "audience": [
+      "salon",
+      "home"
+    ],
+    "meta": {},
+    "slug": "morocco-argan-serum",
+    "sortOrder": 3,
+    "updatedAt": "2026-11-04T06:42:51.495Z"
+  },
+  {
+    "id": 4,
+    "title": "Skincare",
+    "tagline": "Luxury skincare for radiant beauty",
+    "summary": "Luxury skincare for radiant beauty. Rejuvenate and hydrate for smoother, firmer skin.",
+    "story": {
+      "root": {
+        "type": "root",
+        "format": "",
+        "indent": 0,
+        "version": 1,
+        "children": [
+          {
+            "type": "paragraph",
+            "format": "",
+            "indent": 0,
+            "version": 1,
+            "children": [
+              {
+                "mode": "normal",
+                "text": "Luxury Skincare for Radiant Beauty. Rejuvenate & hydrate for smoother, firmer skin, with natural ingredients.",
+                "type": "text",
+                "style": "",
+                "detail": 0,
+                "format": 0,
+                "version": 1
+              }
+            ],
+            "direction": "ltr",
+            "textFormat": 0
+          }
+        ],
+        "direction": "ltr"
+      }
+    },
+    "image": "skincare.jpg",
+    "audience": [
+      "home"
+    ],
+    "meta": {},
+    "slug": "skincare",
+    "sortOrder": 4,
+    "updatedAt": "2026-11-04T06:42:51.551Z"
+  },
+  {
+    "id": 5,
+    "title": "Premium Wax",
+    "tagline": "Premium wax for smooth perfection",
+    "summary": "Professional liposoluble waxes for gentle, effective hair removal. Silky • Gentle • Effective.",
+    "story": {
+      "root": {
+        "type": "root",
+        "format": "",
+        "indent": 0,
+        "version": 1,
+        "children": [
+          {
+            "type": "paragraph",
+            "format": "",
+            "indent": 0,
+            "version": 1,
+            "children": [
+              {
+                "mode": "normal",
+                "text": "Professional at Luxury Touch. The Luxury Smooth waxes are developed for gentle and effective hair removal, for all types of skin.",
+                "type": "text",
+                "style": "",
+                "detail": 0,
+                "format": 0,
+                "version": 1
+              }
+            ],
+            "direction": "ltr",
+            "textFormat": 0
+          },
+          {
+            "type": "paragraph",
+            "format": "",
+            "indent": 0,
+            "version": 1,
+            "children": [
+              {
+                "mode": "normal",
+                "text": "Choose White Chocolate for minimal irritation, or Korean Glass Blueberry gel wax, which removes hair from the root for longer-lasting smoothness.",
+                "type": "text",
+                "style": "",
+                "detail": 0,
+                "format": 0,
+                "version": 1
+              }
+            ],
+            "direction": "ltr",
+            "textFormat": 0
+          }
+        ],
+        "direction": "ltr"
+      }
+    },
+    "image": "wax-white-chocolate.jpg",
+    "audience": [
+      "salon"
+    ],
+    "meta": {},
+    "slug": "premium-wax",
+    "sortOrder": 5,
+    "updatedAt": "2026-11-04T06:42:51.612Z"
+  },
+  {
+    "id": 6,
+    "title": "Brazilian Pro Liss",
+    "tagline": "Smooth | Shine | Transform",
+    "summary": "Professional smoothing system for long-lasting frizz control and silky, smooth hair. Vegan, with keratin, argan oil and macadamia.",
+    "story": {
+      "root": {
+        "type": "root",
+        "format": "",
+        "indent": 0,
+        "version": 1,
+        "children": [
+          {
+            "type": "paragraph",
+            "format": "",
+            "indent": 0,
+            "version": 1,
+            "children": [
+              {
+                "mode": "normal",
+                "text": "Brazilian Pro Liss is a professional smoothing system for long-lasting frizz control and silky, smooth hair: smooth, shine, transform.",
+                "type": "text",
+                "style": "",
+                "detail": 0,
+                "format": 0,
+                "version": 1
+              }
+            ],
+            "direction": "ltr",
+            "textFormat": 0
+          },
+          {
+            "type": "paragraph",
+            "format": "",
+            "indent": 0,
+            "version": 1,
+            "children": [
+              {
+                "mode": "normal",
+                "text": "The Hair Treatment, with Amino Fusion Technology and Tanino Plastia, is a professional salon treatment for all hair types. The Shampoo is free from sulfates, parabens, chloride, phthalates, DEA and TEA, and balances the hair’s natural oil and pH level. Both are vegan, with keratin, argan oil and macadamia.",
+                "type": "text",
+                "style": "",
+                "detail": 0,
+                "format": 0,
+                "version": 1
+              }
+            ],
+            "direction": "ltr",
+            "textFormat": 0
+          }
+        ],
+        "direction": "ltr"
+      }
+    },
+    "image": "luxury-strands.jpg",
+    "audience": [
+      "salon"
+    ],
+    "meta": {},
+    "slug": "brazilian-pro-liss",
+    "sortOrder": 6,
+    "updatedAt": "2026-11-18T05:17:28.901Z"
+  },
+  {
+    "id": 7,
+    "title": "Blonde Elevation",
+    "tagline": "9+ levels of lift",
+    "summary": "Premium violet lightening powder with bond builder, for 9+ levels of lift.",
+    "story": {
+      "root": {
+        "type": "root",
+        "format": "",
+        "indent": 0,
+        "version": 1,
+        "children": [
+          {
+            "type": "paragraph",
+            "format": "",
+            "indent": 0,
+            "version": 1,
+            "children": [
+              {
+                "mode": "normal",
+                "text": "Blonde Elevation is SELESTIN Professional’s premium violet lightening powder with bond builder, for 9+ levels of lift.",
+                "type": "text",
+                "style": "",
+                "detail": 0,
+                "format": 0,
+                "version": 1
+              }
+            ],
+            "direction": "ltr",
+            "textFormat": 0
+          }
+        ],
+        "direction": "ltr"
+      }
+    },
+    "image": "blonde-elevation.jpg",
+    "audience": [
+      "salon"
+    ],
+    "meta": {},
+    "slug": "blonde-elevation",
+    "sortOrder": 7,
+    "updatedAt": "2026-11-18T04:51:17.964Z"
+  }
+]

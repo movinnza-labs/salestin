@@ -4,7 +4,7 @@ import { CMSImage } from '@/components/ui/CMSImage'
 import { Icon } from '@/components/ui/Icon'
 import { Section } from '@/components/ui/Section'
 import { cn } from '@/lib/cn'
-import type { PillarIndexBlock } from '@/payload-types'
+import type { PillarIndexBlock } from '@/content/types'
 
 import { studioEyebrow, studioHeading } from './studio'
 

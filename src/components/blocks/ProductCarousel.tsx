@@ -5,7 +5,7 @@ import { CMSImage } from '@/components/ui/CMSImage'
 import { Section } from '@/components/ui/Section'
 import { loadBlockProducts } from '@/lib/blockProducts'
 import { resolveHref } from '@/lib/links'
-import type { ProductCarouselBlock } from '@/payload-types'
+import type { ProductCarouselBlock } from '@/content/types'
 
 import { ScrollRow } from './ScrollRow'
 

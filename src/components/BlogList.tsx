@@ -4,7 +4,7 @@ import { notFound } from 'next/navigation'
 import { CMSImage } from '@/components/ui/CMSImage'
 import { SectionHeading } from '@/components/ui/SectionHeading'
 import { formatDate } from '@/lib/date'
-import { getPosts } from '@/lib/payload'
+import { getPosts } from '@/lib/content'
 
 export const blogPageHref = (n: number) => (n === 1 ? '/blog' : `/blog/page/${n}`)
 

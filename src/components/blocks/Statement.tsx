@@ -1,6 +1,6 @@
 import { Section } from '@/components/ui/Section'
 import { cn } from '@/lib/cn'
-import type { StatementBlock } from '@/payload-types'
+import type { StatementBlock } from '@/content/types'
 
 import { studioEyebrow } from './studio'
 

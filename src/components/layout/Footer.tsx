@@ -3,7 +3,7 @@ import Link from 'next/link'
 
 import { Logo } from '@/components/ui/Logo'
 import { isExternal, resolveHref } from '@/lib/links'
-import { getGlobal } from '@/lib/payload'
+import { getGlobal } from '@/lib/content'
 import { whatsappHref } from '@/lib/whatsapp'
 
 export async function Footer() {

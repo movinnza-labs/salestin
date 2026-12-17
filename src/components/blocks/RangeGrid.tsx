@@ -4,8 +4,8 @@ import Link from 'next/link'
 import { CMSImage } from '@/components/ui/CMSImage'
 import { Section } from '@/components/ui/Section'
 import { SectionHeading } from '@/components/ui/SectionHeading'
-import { getRanges } from '@/lib/payload'
-import type { Range, RangeGridBlock } from '@/payload-types'
+import { getRanges } from '@/lib/content'
+import type { Range, RangeGridBlock } from '@/content/types'
 
 export async function RangeGrid({ eyebrow, heading, headingAccent, intro, ranges, background }: RangeGridBlock) {
   const selected = (ranges ?? []).filter((r): r is Range => typeof r === 'object')

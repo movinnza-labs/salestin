@@ -3,8 +3,8 @@ import { CMSLink } from '@/components/ui/CMSLink'
 import { Section } from '@/components/ui/Section'
 import { SectionHeading } from '@/components/ui/SectionHeading'
 import { resolveHref } from '@/lib/links'
-import { getBanners } from '@/lib/payload'
-import type { BannersBlock } from '@/payload-types'
+import { getBanners } from '@/lib/content'
+import type { BannersBlock } from '@/content/types'
 
 import { HeroCarousel, type Slide } from './HeroCarousel'
 

@@ -4,7 +4,7 @@ import Link from 'next/link'
 import { CMSLink } from '@/components/ui/CMSLink'
 import { Logo } from '@/components/ui/Logo'
 import { resolveHref } from '@/lib/links'
-import { getGlobal } from '@/lib/payload'
+import { getGlobal } from '@/lib/content'
 
 import { MobileNav } from './MobileNav'
 import { type NavItem, type NavLeaf, NavLinks } from './NavLinks'

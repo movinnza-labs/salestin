@@ -3,7 +3,7 @@ import Link from 'next/link'
 
 import { buttonClass } from '@/components/ui/CMSLink'
 import { CMSImage } from '@/components/ui/CMSImage'
-import type { Product } from '@/payload-types'
+import type { Product } from '@/content/types'
 
 /** The fields a card shows; a full Product works too. */
 export type ProductCardData = Pick<Product, 'slug' | 'title' | 'image' | 'range' | 'professionalOnly' | 'size' | 'summary'>

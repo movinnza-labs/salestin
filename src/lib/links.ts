@@ -1,4 +1,4 @@
-import type { Header, Page, Post, Product, ProductCategory, Range } from '@/payload-types'
+import type { Header, Page, Post, Product, ProductCategory, Range } from '@/content/types'
 
 /** Shape produced by src/fields/link.ts */
 export type LinkValue = NonNullable<Header['cta']>

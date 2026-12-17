@@ -3,12 +3,12 @@
 nodeLinker: hoisted
 
 allowBuilds:
+  esbuild: set this to true or false
   sharp: true
-  esbuild: true
   unrs-resolver: true
 
-# Patched versions of vulnerable transitive dependencies (pnpm audit).
+# Patched versions of vulnerable transitive dependencies (pnpm audit, Dec 2026).
 overrides:
-  dompurify: ^3.4.17
-  happy-dom: ^21.0.4
-  '@esbuild-kit/core-utils>esbuild': ^0.25.0
+  cross-spawn: ^7.1.2
+  'semver@7': ^7.8.6
+  'semver@6': ^6.3.2

@@ -11,19 +11,16 @@ import { CMSImage } from '@/components/ui/CMSImage'
 import { buttonClass } from '@/components/ui/CMSLink'
 import { Icon } from '@/components/ui/Icon'
 import { RichText } from '@/components/ui/RichText'
-import { audienceLabel, freeFromLabel } from '@/fields/productOptions'
+import { audienceLabel, freeFromLabel } from '@/lib/productOptions'
 import { asMedia } from '@/lib/media'
-import { getGlobal, getProductBySlug, getProducts, safeParams } from '@/lib/payload'
+import { getGlobal, getProductBySlug, getProducts } from '@/lib/content'
 import { buildMetadata, ogImageUrl, siteUrl } from '@/lib/seo'
 import { productEnquiryMessage, whatsappHref } from '@/lib/whatsapp'
-import type { ProductCategory, Range } from '@/payload-types'
-
-// publishing refreshes pages at once (src/hooks/revalidate.ts); this is only a daily safety net
-export const revalidate = 86400
+import type { ProductCategory, Range } from '@/content/types'
 
 type Props = { params: Promise<{ slug: string }> }
 
-export const generateStaticParams = () => safeParams(async () => (await getProducts()).map((p) => ({ slug: p.slug })))
+export const generateStaticParams = () => getProducts().map((p) => ({ slug: p.slug }))
 
 export async function generateMetadata({ params }: Props) {
   const { slug } = await params

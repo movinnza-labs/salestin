@@ -6,15 +6,12 @@ import { JsonLd } from '@/components/JsonLd'
 import { CMSImage } from '@/components/ui/CMSImage'
 import { RichText } from '@/components/ui/RichText'
 import { formatDate } from '@/lib/date'
-import { getGlobal, getPostBySlug, getPostSlugs, safeParams } from '@/lib/payload'
+import { getGlobal, getPostBySlug, getPostSlugs } from '@/lib/content'
 import { buildMetadata, ogImageUrl, siteUrl } from '@/lib/seo'
-
-// publishing refreshes pages at once (src/hooks/revalidate.ts); this is only a daily safety net
-export const revalidate = 86400
 
 type Props = { params: Promise<{ slug: string }> }
 
-export const generateStaticParams = () => safeParams(async () => (await getPostSlugs()).map((slug) => ({ slug })))
+export const generateStaticParams = () => getPostSlugs().map((slug) => ({ slug }))
 
 export async function generateMetadata({ params }: Props) {
   const { slug } = await params

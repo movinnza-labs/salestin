@@ -1,0 +1,162 @@
+{
+  "about": "Luxury in Every Strand. Inspiration in Every Innovation. SELESTIN Professional – Where Luxury Meets Science. Where Beauty Begins.",
+  "columns": [
+    {
+      "heading": "Explore",
+      "links": [
+        {
+          "link": {
+            "type": "internal",
+            "reference": {
+              "relationTo": "pages",
+              "value": "about-us"
+            },
+            "label": "About Us"
+          }
+        },
+        {
+          "link": {
+            "type": "custom",
+            "reference": {
+              "relationTo": "pages",
+              "value": "about-us"
+            },
+            "url": "/shop",
+            "label": "Shop"
+          }
+        },
+        {
+          "link": {
+            "type": "internal",
+            "reference": {
+              "relationTo": "pages",
+              "value": "salon-partner"
+            },
+            "label": "Salon Partner"
+          }
+        },
+        {
+          "link": {
+            "type": "custom",
+            "reference": {
+              "relationTo": "pages",
+              "value": "contact"
+            },
+            "url": "/blog",
+            "label": "Blog"
+          }
+        },
+        {
+          "link": {
+            "type": "internal",
+            "reference": {
+              "relationTo": "pages",
+              "value": "contact"
+            },
+            "label": "Contact Us"
+          }
+        }
+      ]
+    },
+    {
+      "heading": "Our Ranges",
+      "links": [
+        {
+          "link": {
+            "type": "internal",
+            "reference": {
+              "relationTo": "ranges",
+              "value": "nano-silk-arginina"
+            },
+            "label": "Nano Silk Arginina"
+          }
+        },
+        {
+          "link": {
+            "type": "internal",
+            "reference": {
+              "relationTo": "ranges",
+              "value": "keratin-shine-bond"
+            },
+            "label": "Keratin Shine Bond"
+          }
+        },
+        {
+          "link": {
+            "type": "internal",
+            "reference": {
+              "relationTo": "ranges",
+              "value": "morocco-argan-serum"
+            },
+            "label": "Morocco Argan Serum"
+          }
+        },
+        {
+          "link": {
+            "type": "internal",
+            "reference": {
+              "relationTo": "ranges",
+              "value": "skincare"
+            },
+            "label": "Skincare"
+          }
+        },
+        {
+          "link": {
+            "type": "internal",
+            "reference": {
+              "relationTo": "ranges",
+              "value": "premium-wax"
+            },
+            "label": "Premium Wax"
+          }
+        },
+        {
+          "link": {
+            "type": "internal",
+            "reference": {
+              "relationTo": "ranges",
+              "value": "brazilian-pro-liss"
+            },
+            "label": "Brazilian Pro Liss"
+          }
+        },
+        {
+          "link": {
+            "type": "internal",
+            "reference": {
+              "relationTo": "ranges",
+              "value": "blonde-elevation"
+            },
+            "label": "Blonde Elevation"
+          }
+        }
+      ]
+    },
+    {
+      "heading": "Legal",
+      "links": [
+        {
+          "link": {
+            "type": "internal",
+            "reference": {
+              "relationTo": "pages",
+              "value": null
+            },
+            "label": "Privacy Policy"
+          }
+        },
+        {
+          "link": {
+            "type": "internal",
+            "reference": {
+              "relationTo": "pages",
+              "value": null
+            },
+            "label": "Terms and Conditions"
+          }
+        }
+      ]
+    }
+  ]
+}

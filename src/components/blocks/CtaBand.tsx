@@ -4,7 +4,7 @@ import Link from 'next/link'
 import { Section } from '@/components/ui/Section'
 import { cn } from '@/lib/cn'
 import { resolveHref } from '@/lib/links'
-import type { CtaBandBlock } from '@/payload-types'
+import type { CtaBandBlock } from '@/content/types'
 
 import { studioButton, studioEyebrow, studioHeading } from './studio'
 

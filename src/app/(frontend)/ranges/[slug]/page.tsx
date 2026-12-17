@@ -6,16 +6,13 @@ import { ProductCard } from '@/components/product/ProductCard'
 import { CMSImage } from '@/components/ui/CMSImage'
 import { buttonClass } from '@/components/ui/CMSLink'
 import { RichText } from '@/components/ui/RichText'
-import { audienceLabel } from '@/fields/productOptions'
-import { getProducts, getRangeBySlug, getRanges, safeParams } from '@/lib/payload'
+import { audienceLabel } from '@/lib/productOptions'
+import { getProducts, getRangeBySlug, getRanges } from '@/lib/content'
 import { buildMetadata } from '@/lib/seo'
-
-// publishing refreshes pages at once (src/hooks/revalidate.ts); this is only a daily safety net
-export const revalidate = 86400
 
 type Props = { params: Promise<{ slug: string }> }
 
-export const generateStaticParams = () => safeParams(async () => (await getRanges()).map((r) => ({ slug: r.slug })))
+export const generateStaticParams = () => getRanges().map((r) => ({ slug: r.slug }))
 
 export async function generateMetadata({ params }: Props) {
   const { slug } = await params

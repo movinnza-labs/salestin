@@ -1,6 +1,6 @@
-import type { Product, ProductCategory, Range } from '@/payload-types'
+import type { Product, ProductCategory, Range } from '@/content/types'
 
-import { getProducts } from './payload'
+import { getProducts } from './content'
 
 type Source = {
   source?: 'all' | 'featured' | 'range' | 'category' | 'manual' | null

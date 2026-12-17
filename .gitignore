@@ -40,7 +40,6 @@ next-env.d.ts
 
 .env
 
-/media
 
 # Playwright
 node_modules/
@@ -49,5 +48,3 @@ node_modules/
 /blob-report/
 /playwright/.cache/
 
-# local PostgreSQL cluster (pnpm db:start)
-/.pgdata

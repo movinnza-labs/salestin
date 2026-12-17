@@ -5,7 +5,7 @@ import { CMSImage } from '@/components/ui/CMSImage'
 import { Section } from '@/components/ui/Section'
 import { cn } from '@/lib/cn'
 import { resolveHref } from '@/lib/links'
-import type { SplitHeroBlock } from '@/payload-types'
+import type { SplitHeroBlock } from '@/content/types'
 
 import { studioButton, studioEyebrow, studioHeading } from './studio'
 

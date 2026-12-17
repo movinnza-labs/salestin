@@ -8,7 +8,7 @@ import { SectionHeading } from '@/components/ui/SectionHeading'
 import { loadBlockProducts } from '@/lib/blockProducts'
 import { resolveHref } from '@/lib/links'
 import { cn } from '@/lib/cn'
-import type { Product, ProductGridBlock } from '@/payload-types'
+import type { Product, ProductGridBlock } from '@/content/types'
 
 import { studioEyebrow, studioHeading } from './studio'
 

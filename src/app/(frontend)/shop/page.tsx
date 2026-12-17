@@ -2,14 +2,12 @@ import { Suspense } from 'react'
 
 import { ShopBrowser, ShopBrowserFromUrl, type ShopItem } from '@/components/product/ShopBrowser'
 import { emptyFilters } from '@/components/product/ShopFilters'
-import { audienceOptions, concernOptions } from '@/fields/productOptions'
-import { getCategories, getProducts, getRanges } from '@/lib/payload'
+import { audienceOptions, concernOptions } from '@/lib/productOptions'
+import { getCategories, getProducts, getRanges } from '@/lib/content'
 import { buildMetadata } from '@/lib/seo'
-import type { Product } from '@/payload-types'
+import type { Product } from '@/content/types'
 
-// Static and cached: filtering runs in the browser (see ShopBrowser), so the shop
-// costs no server work per visit. Publishing a product refreshes it at once.
-export const revalidate = 86400
+// Static: filtering runs in the browser (see ShopBrowser), so the shop costs no server work per visit.
 
 export const generateMetadata = () =>
   buildMetadata({

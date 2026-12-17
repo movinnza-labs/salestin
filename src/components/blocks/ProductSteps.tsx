@@ -4,7 +4,7 @@ import { CMSImage } from '@/components/ui/CMSImage'
 import { Section } from '@/components/ui/Section'
 import { SectionHeading } from '@/components/ui/SectionHeading'
 import { cn } from '@/lib/cn'
-import type { Product, ProductStepsBlock } from '@/payload-types'
+import type { Product, ProductStepsBlock } from '@/content/types'
 
 import { studioEyebrow, studioHeading } from './studio'
 
@@ -18,9 +18,7 @@ export function ProductSteps({
   style,
   background,
 }: ProductStepsBlock) {
-  const list = products.filter(
-    (p): p is Product => typeof p === 'object' && (p as Product)._status !== 'draft',
-  )
+  const list = products.filter((p): p is Product => typeof p === 'object')
   if (!list.length) return null
   if (style === 'cards')
     return <ProductStepCards {...{ eyebrow, heading, headingAccent, intro, background, list }} />

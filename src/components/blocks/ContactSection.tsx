@@ -5,9 +5,9 @@ import { InquiryForm } from '@/components/forms/InquiryForm'
 import { PartnerForm } from '@/components/forms/PartnerForm'
 import { Section } from '@/components/ui/Section'
 import { SectionHeading } from '@/components/ui/SectionHeading'
-import { getGlobal, getProducts } from '@/lib/payload'
+import { getGlobal, getProducts } from '@/lib/content'
 import { whatsappHref } from '@/lib/whatsapp'
-import type { ContactSectionBlock } from '@/payload-types'
+import type { ContactSectionBlock } from '@/content/types'
 
 /** Google Maps embed: the URL from Site settings, or a search for the address. */
 const mapSrc = (mapUrl?: string | null, address?: string | null) => {

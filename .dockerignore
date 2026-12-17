@@ -7,7 +7,6 @@
 
 # local data
 .pgdata
-media
 images
 
 # dependencies and build output (rebuilt inside the image)

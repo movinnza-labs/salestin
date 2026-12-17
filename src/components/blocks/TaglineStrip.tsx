@@ -1,5 +1,5 @@
 import { cn } from '@/lib/cn'
-import type { TaglineStripBlock } from '@/payload-types'
+import type { TaglineStripBlock } from '@/content/types'
 
 const columns = { 1: '', 2: 'md:grid-cols-2', 3: 'md:grid-cols-3', 4: 'md:grid-cols-4' } as const
 

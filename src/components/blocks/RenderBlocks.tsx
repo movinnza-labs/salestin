@@ -1,4 +1,4 @@
-import type { Page } from '@/payload-types'
+import type { Page } from '@/content/types'
 
 import { Banners } from './Banners'
 import { CategoryGrid } from './CategoryGrid'

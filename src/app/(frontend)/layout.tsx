@@ -5,7 +5,7 @@ import type { ReactNode } from 'react'
 
 import { Footer } from '@/components/layout/Footer'
 import { Header } from '@/components/layout/Header'
-import { getGlobal } from '@/lib/payload'
+import { getGlobal } from '@/lib/content'
 import { siteUrl } from '@/lib/seo'
 
 import './globals.css'

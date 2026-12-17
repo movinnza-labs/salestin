@@ -3,7 +3,7 @@ import Link from 'next/link'
 import { Section } from '@/components/ui/Section'
 import { cn } from '@/lib/cn'
 import { resolveHref } from '@/lib/links'
-import type { TreatmentCardsBlock } from '@/payload-types'
+import type { TreatmentCardsBlock } from '@/content/types'
 
 import { studioEyebrow, studioHeading } from './studio'
 

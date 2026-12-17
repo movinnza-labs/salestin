@@ -8,7 +8,7 @@ import { Section } from '@/components/ui/Section'
 import { cn } from '@/lib/cn'
 import { resolveHref } from '@/lib/links'
 import { asMedia, mediaSrc } from '@/lib/media'
-import type { ProductShowcaseBlock } from '@/payload-types'
+import type { ProductShowcaseBlock } from '@/content/types'
 
 import { ShowcaseVideo } from './ShowcaseVideo'
 import { studioButton, studioEyebrow, studioHeading } from './studio'
