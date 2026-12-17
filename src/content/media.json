@@ -910,29 +910,11 @@
       }
     }
   },
-  "blonde-elevation-lifestyle.jpg": {
+  "blonde-elevation-400g.jpg": {
     "id": 41,
-    "alt": "Blonde Elevation 9+ Levels of Lift lightening powder tub photographed outdoors",
+    "alt": "Blonde Elevation 9+ Levels of Lift premium violet lightening powder, 400 g tub, photographed outdoors",
     "width": 900,
     "height": 1600,
-    "focalX": 50,
-    "focalY": 50,
-    "sizes": {
-      "thumbnail": {
-        "filename": "blonde-elevation-lifestyle-400x711.jpg",
-        "width": 400,
-        "height": 711
-      },
-      "card": {
-        "filename": "blonde-elevation-lifestyle-900x1600.jpg",
-        "width": 900,
-        "height": 1600
-      },
-      "og": {
-        "filename": "blonde-elevation-lifestyle-1200x630.jpg",
-        "width": 1200,
-        "height": 630
-      }
-    }
+    "sizes": {}
   }
 }
