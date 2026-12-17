@@ -6,8 +6,9 @@ const __filename = fileURLToPath(import.meta.url)
 const dirname = path.dirname(__filename)
 
 const nextConfig: NextConfig = {
-  // minimal server bundle for the Docker image (see Dockerfile)
-  output: 'standalone',
+  // Minimal server bundle for the Docker image only (the Dockerfile sets BUILD_STANDALONE).
+  // Hosts that run `next start` themselves, such as Hostinger, need the normal build.
+  output: process.env.BUILD_STANDALONE === 'true' ? 'standalone' : undefined,
   images: {
     localPatterns: [
       {

@@ -118,6 +118,20 @@ Next.js **standalone** server in the image, non-root user, `MALLOC_ARENA_MAX=2`.
    **Metrics → Memory** for a day or two after deploying.
 5. Recommended: Cloudflare in front (caches images, CSS, JS; `www` redirect there; Bot Fight Mode if needed).
 
+### Hostinger (Node.js Web App)
+
+1. hPanel → **Websites → Add website → Node.js Apps** (or the existing app) → **Import Git repository**:
+   `movinnza-labs/salestin`, branch `nextjs-only` (or `main` once it is updated).
+2. Build settings: framework **Next.js**, Node **22.x**, build command `npm run build`, start command
+   `npm run start`, output directory `.next` (Hostinger detects pnpm from the lockfile).
+3. Environment variables: `NEXT_PUBLIC_SERVER_URL` (the site URL, no trailing slash), the `SMTP_*` values, and
+   optionally `MALLOC_ARENA_MAX=2`.
+4. Deploy, then connect the domain and turn on SSL in hPanel.
+
+Hostinger copies the app folder, which breaks pnpm's usual symlinked `node_modules`; `nodeLinker: hoisted`
+(`pnpm-workspace.yaml`, `.npmrc`) prevents that. The standalone output is only used in the Docker image
+(`BUILD_STANDALONE=true`), because Hostinger runs `next start` itself.
+
 ### Other hosts
 
 ```bash

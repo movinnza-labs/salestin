@@ -16,6 +16,7 @@ COPY --from=deps /app/node_modules ./node_modules
 COPY . .
 # inlined into the pages at build time (canonical URLs, sitemap, Open Graph)
 ARG NEXT_PUBLIC_SERVER_URL
+ENV BUILD_STANDALONE=true
 RUN pnpm build
 
 # ── runtime: only the standalone server ────────────────────────────────────────
