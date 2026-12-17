@@ -2,8 +2,12 @@
 # (e.g. Hostinger) break pnpm's default symlinked layout.
 nodeLinker: hoisted
 
+# Packages allowed to run install scripts (sharp downloads its image library).
+# pnpm 10 reads onlyBuiltDependencies, pnpm 11 reads allowBuilds; both are kept so either works.
+onlyBuiltDependencies:
+  - sharp
+  - unrs-resolver
 allowBuilds:
-  esbuild: set this to true or false
   sharp: true
   unrs-resolver: true
 
