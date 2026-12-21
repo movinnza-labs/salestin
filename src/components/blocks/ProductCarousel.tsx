@@ -39,7 +39,7 @@ export async function ProductCarousel(block: ProductCarouselBlock) {
 
       <div className="mt-6">
         <ScrollRow label="Products">
-          {products.map((product, i) => (
+          {products.map((product) => (
             <li key={product.id} className="w-[72vw] max-w-[320px] shrink-0 snap-start sm:w-[300px]">
               <Link href={`/products/${product.slug}`} className="group block">
                 <div className="relative aspect-[3/4] overflow-hidden rounded-t-full bg-lavender-50 ring-1 ring-line">
@@ -53,12 +53,9 @@ export async function ProductCarousel(block: ProductCarouselBlock) {
                     <ArrowUpRight className="size-4" aria-hidden />
                   </span>
                 </div>
-                <div className="mt-5 flex items-baseline gap-4">
-                  <span className="font-display text-lg text-gold-600 italic tabular-nums">No. {String(i + 1).padStart(2, '0')}</span>
-                  {typeof product.range === 'object' && product.range && (
-                    <span className="truncate text-[11px] tracking-[0.18em] text-muted uppercase">{product.range.title}</span>
-                  )}
-                </div>
+                {typeof product.range === 'object' && product.range && (
+                  <p className="mt-5 truncate text-[11px] tracking-[0.18em] text-muted uppercase">{product.range.title}</p>
+                )}
                 <h3 className="mt-1 font-display text-2xl leading-tight font-normal transition-colors group-hover:text-plum-600">
                   {product.title}
                 </h3>

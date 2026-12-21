@@ -42,6 +42,16 @@
             "type": "internal",
             "reference": {
               "relationTo": "ranges",
+              "value": "brazilian-pro-liss"
+            },
+            "label": "Brazilian Pro Liss"
+          }
+        },
+        {
+          "link": {
+            "type": "internal",
+            "reference": {
+              "relationTo": "ranges",
               "value": "nano-silk-arginina"
             },
             "label": "Nano Silk Arginina"
@@ -85,16 +95,6 @@
               "value": "premium-wax"
             },
             "label": "Premium Wax"
-          }
-        },
-        {
-          "link": {
-            "type": "internal",
-            "reference": {
-              "relationTo": "ranges",
-              "value": "brazilian-pro-liss"
-            },
-            "label": "Brazilian Pro Liss"
           }
         },
         {

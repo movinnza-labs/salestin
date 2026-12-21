@@ -64,7 +64,7 @@
       "cleansing"
     ],
     "featured": false,
-    "sortOrder": 1,
+    "sortOrder": 3,
     "updatedAt": "2026-11-04T06:42:51.914Z"
   },
   {
@@ -217,7 +217,7 @@
       "repair"
     ],
     "featured": false,
-    "sortOrder": 2,
+    "sortOrder": 4,
     "updatedAt": "2026-11-04T06:42:52.416Z"
   },
   {
@@ -289,7 +289,7 @@
       "smoothing"
     ],
     "featured": false,
-    "sortOrder": 3,
+    "sortOrder": 5,
     "updatedAt": "2026-11-04T06:42:52.723Z"
   },
   {
@@ -358,7 +358,7 @@
       "shine"
     ],
     "featured": false,
-    "sortOrder": 4,
+    "sortOrder": 6,
     "updatedAt": "2026-11-04T06:42:52.898Z"
   },
   {
@@ -533,7 +533,7 @@
       "smoothing"
     ],
     "featured": false,
-    "sortOrder": 5,
+    "sortOrder": 7,
     "updatedAt": "2026-11-04T06:42:53.101Z"
   },
   {
@@ -669,7 +669,7 @@
       "cleansing"
     ],
     "featured": true,
-    "sortOrder": 6,
+    "sortOrder": 8,
     "updatedAt": "2026-11-04T06:42:53.333Z"
   },
   {
@@ -834,7 +834,7 @@
       "shine"
     ],
     "featured": true,
-    "sortOrder": 7,
+    "sortOrder": 9,
     "updatedAt": "2026-11-04T06:42:53.548Z"
   },
   {
@@ -995,7 +995,7 @@
       "shine"
     ],
     "featured": true,
-    "sortOrder": 8,
+    "sortOrder": 10,
     "updatedAt": "2026-11-04T06:42:53.772Z"
   },
   {
@@ -1134,7 +1134,7 @@
       "smoothing"
     ],
     "featured": true,
-    "sortOrder": 9,
+    "sortOrder": 11,
     "updatedAt": "2026-11-04T06:42:53.999Z"
   },
   {
@@ -1297,7 +1297,7 @@
       "hair-removal"
     ],
     "featured": false,
-    "sortOrder": 10,
+    "sortOrder": 12,
     "updatedAt": "2026-11-04T06:42:54.228Z"
   },
   {
@@ -1460,7 +1460,7 @@
       "hair-removal"
     ],
     "featured": false,
-    "sortOrder": 11,
+    "sortOrder": 13,
     "updatedAt": "2026-11-04T06:42:54.471Z"
   },
   {
@@ -1672,7 +1672,7 @@
       "shine"
     ],
     "featured": false,
-    "sortOrder": 12,
+    "sortOrder": 1,
     "updatedAt": "2026-11-18T04:51:18.377Z"
   },
   {
@@ -1883,7 +1883,7 @@
       "cleansing"
     ],
     "featured": false,
-    "sortOrder": 13,
+    "sortOrder": 2,
     "updatedAt": "2026-11-18T04:51:18.994Z"
   },
   {
