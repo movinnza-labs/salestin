@@ -870,14 +870,18 @@ export interface CompanyDetailsBlock {
   blockType: 'companyDetails';
 }
 export interface EditorialHeroBlock {
+  /**
+   * When set, the hero becomes an auto-playing slider and the single-slide fields below are ignored.
+   */
+  slides?: EditorialHeroSlide[] | null;
   eyebrow?: string | null;
-  heading: string;
+  heading?: string | null;
   headingAccent?: string | null;
   text?: string | null;
   /**
    * Portrait image, shown in an arch frame.
    */
-  image: number | Media;
+  image?: number | Media | null;
   /**
    * Small round image overlapping the arch.
    */
@@ -950,6 +954,21 @@ export interface EditorialHeroBlock {
   id?: string | null;
   blockType: 'editorialHero';
 }
+/**
+ * One slide of the editorial hero slider.
+ */
+export type EditorialHeroSlide = Pick<
+  EditorialHeroBlock,
+  'eyebrow' | 'text' | 'detailImage' | 'detailCaption' | 'primaryCta' | 'secondaryCta' | 'id'
+> & {
+  heading: string;
+  headingAccent?: string | null;
+  image: number | Media;
+  /**
+   * CSS object-position for the arch image, e.g. "75% 50%".
+   */
+  imagePosition?: string | null;
+};
 export interface MarqueeBlock {
   items: {
     text: string;

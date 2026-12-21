@@ -833,5 +833,20 @@
         "height": 630
       }
     }
+  },
+  "pro-liss-model.jpg": {
+    "id": 43,
+    "alt": "Model with long, glossy, straight brown hair after the Brazilian Pro Liss treatment",
+    "width": 546,
+    "height": 728,
+    "focalX": 50,
+    "focalY": 50,
+    "sizes": {
+      "thumbnail": {
+        "filename": "pro-liss-model-400x533.jpg",
+        "width": 400,
+        "height": 533
+      }
+    }
   }
 }

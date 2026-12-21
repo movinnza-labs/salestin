@@ -286,28 +286,135 @@
     "title": "Home",
     "layout": [
       {
-        "eyebrow": "SELESTIN Professional",
-        "heading": "Luxury in Every Strand.",
-        "headingAccent": "Inspiration in Every Innovation.",
-        "text": "Where Luxury Meets Science. Where Beauty Begins.",
-        "image": "glossy-hair.jpg",
-        "detailImage": "argan-serum.jpg",
-        "detailCaption": "Morocco Argan Serum",
         "sideLabel": "Professional Hair Care",
         "blockType": "editorialHero",
-        "primaryCta": {
-          "type": "custom",
-          "url": "/shop",
-          "label": "Shop the range"
-        },
-        "secondaryCta": {
-          "type": "internal",
-          "reference": {
-            "relationTo": "pages",
-            "value": "salon-partner"
+        "slides": [
+          {
+            "eyebrow": "New · Brazilian Pro Liss",
+            "heading": "Smooth. Shine.",
+            "headingAccent": "Transform.",
+            "text": "Professional smoothing treatment for long-lasting frizz control and silky, smooth hair. With keratin, argan oil and macadamia.",
+            "image": "pro-liss-model.jpg",
+            "detailImage": "pro-liss-treatment.jpg",
+            "detailCaption": "Pro Liss Hair Treatment",
+            "primaryCta": {
+              "type": "internal",
+              "reference": {
+                "relationTo": "products",
+                "value": "brazilian-pro-liss-hair-treatment"
+              },
+              "label": "Discover Pro Liss"
+            },
+            "secondaryCta": {
+              "type": "internal",
+              "reference": {
+                "relationTo": "pages",
+                "value": "salon-partner"
+              },
+              "label": "Become a salon partner"
+            }
           },
-          "label": "Become a salon partner"
-        }
+          {
+            "eyebrow": "Nano Silk Arginina",
+            "heading": "Repair from",
+            "headingAccent": "within.",
+            "text": "Salon treatment with Nano Silk and Arginia Protein to repair, strengthen and nourish the hair.",
+            "image": "smoothing-mask-model.jpg",
+            "detailImage": "shot-protein-treatment.jpg",
+            "detailCaption": "Nano Silk Treatment",
+            "primaryCta": {
+              "type": "internal",
+              "reference": {
+                "relationTo": "ranges",
+                "value": "nano-silk-arginina"
+              },
+              "label": "Explore Nano Silk"
+            },
+            "secondaryCta": {
+              "type": "internal",
+              "reference": {
+                "relationTo": "pages",
+                "value": "salon-partner"
+              },
+              "label": "Become a salon partner"
+            }
+          },
+          {
+            "eyebrow": "Keratin Shine Bond",
+            "heading": "Strength &",
+            "headingAccent": "lasting shine.",
+            "text": "Shampoo and hair mask with Hydrolyzed Keratin to strengthen hair bonds, reduce breakage and enhance shine.",
+            "image": "glossy-hair.jpg",
+            "detailImage": "shot-keratin-mask.jpg",
+            "detailCaption": "Keratin Shine Bond",
+            "primaryCta": {
+              "type": "internal",
+              "reference": {
+                "relationTo": "ranges",
+                "value": "keratin-shine-bond"
+              },
+              "label": "Explore Keratin"
+            },
+            "secondaryCta": {
+              "type": "internal",
+              "reference": {
+                "relationTo": "pages",
+                "value": "salon-partner"
+              },
+              "label": "Become a salon partner"
+            }
+          },
+          {
+            "eyebrow": "Blonde Elevation",
+            "heading": "9+ levels",
+            "headingAccent": "of lift.",
+            "text": "Premium violet lightening powder with bond builder, for bright, even blondes. 400 g.",
+            "image": "blonde-elevation-400g.jpg",
+            "imagePosition": "50% 60%",
+            "primaryCta": {
+              "type": "internal",
+              "reference": {
+                "relationTo": "products",
+                "value": "blonde-elevation-lightening-powder"
+              },
+              "label": "Discover Blonde Elevation"
+            },
+            "secondaryCta": {
+              "type": "internal",
+              "reference": {
+                "relationTo": "pages",
+                "value": "salon-partner"
+              },
+              "label": "Become a salon partner"
+            }
+          },
+          {
+            "eyebrow": "Skin care · Premium Wax",
+            "heading": "Smooth skin,",
+            "headingAccent": "gentle wax.",
+            "text": "White Chocolate and Korean Glass Blueberry liposoluble waxes for gentle, effective hair removal.",
+            "image": "wax-korean-glass.jpg",
+            "detailImage": "wax-white-chocolate.jpg",
+            "detailCaption": "White Chocolate Wax",
+            "primaryCta": {
+              "type": "internal",
+              "reference": {
+                "relationTo": "ranges",
+                "value": "premium-wax"
+              },
+              "label": "Explore the waxes"
+            },
+            "secondaryCta": {
+              "type": "internal",
+              "reference": {
+                "relationTo": "pages",
+                "value": "salon-partner"
+              },
+              "label": "Become a salon partner"
+            },
+            "imagePosition": "50% 17%"
+          }
+        ]
       },
       {
         "background": "dark",
