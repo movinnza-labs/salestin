@@ -789,26 +789,6 @@
       }
     }
   },
-  "blonde-elevation-400g.jpg": {
-    "id": 41,
-    "alt": "Blonde Elevation 9+ Levels of Lift premium violet lightening powder, 400 g tub, photographed outdoors",
-    "width": 900,
-    "height": 1600,
-    "sizes": {
-      "thumbnail": {
-        "filename": "blonde-elevation-400g-400x711.jpg",
-        "width": 400,
-        "height": 711
-      },
-      "og": {
-        "filename": "blonde-elevation-400g-1200x630.jpg",
-        "width": 1200,
-        "height": 630
-      }
-    },
-    "focalX": 50,
-    "focalY": 50
-  },
   "pro-liss-poster-home.jpg": {
     "id": 42,
     "alt": "Brazilian Pro Liss Hair Treatment: model with long, glossy straight brown hair beside the 1000 ml bottle",
@@ -846,6 +826,26 @@
         "filename": "pro-liss-model-400x533.jpg",
         "width": 400,
         "height": 533
+      }
+    }
+  },
+  "blonde-elevation-studio.jpg": {
+    "id": 44,
+    "alt": "Blonde Elevation 9+ Levels of Lift premium violet lightening powder, 400 g tub, on a soft lavender background",
+    "width": 900,
+    "height": 1125,
+    "focalX": 50,
+    "focalY": 50,
+    "sizes": {
+      "thumbnail": {
+        "filename": "blonde-elevation-studio-400x500.jpg",
+        "width": 400,
+        "height": 500
+      },
+      "og": {
+        "filename": "blonde-elevation-studio-1200x630.jpg",
+        "width": 1200,
+        "height": 630
       }
     }
   }
