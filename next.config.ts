@@ -31,7 +31,13 @@ const nextConfig: NextConfig = {
     },
   ],
   // the catalogue moved to /shop
-  redirects: async () => [{ source: '/products', destination: '/shop', permanent: true }],
+  redirects: async () => [
+    { source: '/products', destination: '/shop', permanent: true },
+    // Old homepage drafts; version 2 is now the homepage.
+    { source: '/home', destination: '/', permanent: true },
+    { source: '/home-v2', destination: '/', permanent: true },
+    { source: '/home-v3', destination: '/', permanent: true },
+  ],
   turbopack: {
     root: path.resolve(dirname),
   },

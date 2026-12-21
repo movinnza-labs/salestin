@@ -27,6 +27,7 @@ export function ProductShowcase({
   videoPoster,
   mediaPosition,
   style,
+  frame,
   background,
 }: ProductShowcaseBlock) {
   const editorial = style === 'editorial'
@@ -43,7 +44,7 @@ export function ProductShowcase({
           <div
             className={cn(
               'relative mx-auto aspect-[2/3] max-w-md overflow-hidden bg-ink shadow-lift',
-              editorial ? 'rounded-t-full' : 'rounded-xl',
+              editorial && frame !== 'rounded' ? 'rounded-t-full' : 'rounded-xl',
             )}
           >
             {isVideo && doc?.url ? (

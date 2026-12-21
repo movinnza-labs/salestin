@@ -90,12 +90,10 @@ Rich-text fields use Lexical JSON, rendered by `src/components/ui/RichText.tsx`.
 (slugs `privacy-policy`, `terms-and-conditions`) with a `richText` block, and set the two footer links in
 `footer.json` to those slugs.
 
-### Alternative homepages
+### Homepage
 
-`/home-v2` (editorial) and `/home-v3` (studio) are hidden from search engines. To make one the live homepage, change
-the current home page's slug to `home-v1` with `"hideFromSearch": true`, then change the chosen page's slug to `home`
-and remove its `hideFromSearch`. The model photos used by v3 are AI-generated stand-ins; replace them with real
-photography before launch.
+The homepage is the page with slug `home` in `pages.json` (the editorial design, formerly `/home-v2`). The earlier
+homepage drafts were removed; `/home-v2` and `/home-v3` redirect to `/`.
 
 ---
 

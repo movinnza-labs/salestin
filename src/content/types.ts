@@ -1485,6 +1485,10 @@ export interface ProductShowcaseBlock {
   videoPoster?: (number | null) | Media;
   mediaPosition?: ('left' | 'right') | null;
   style?: ('studio' | 'editorial') | null;
+  /**
+   * Image frame. Defaults to an arch for the editorial style; 'rounded' keeps a poster's corners visible.
+   */
+  frame?: ('arch' | 'rounded') | null;
   background?: ('white' | 'cream' | 'lavender' | 'dark' | 'mist' | 'gold') | null;
   id?: string | null;
   blockType: 'productShowcase';

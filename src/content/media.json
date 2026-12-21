@@ -639,56 +639,6 @@
       }
     }
   },
-  "stylist-portrait.jpg": {
-    "id": 29,
-    "alt": "Hair stylist with long glossy dark hair holding scissors and a comb in a bright studio",
-    "width": 1024,
-    "height": 1536,
-    "focalX": 66,
-    "focalY": 28,
-    "sizes": {
-      "thumbnail": {
-        "filename": "stylist-portrait-400x600.jpg",
-        "width": 400,
-        "height": 600
-      },
-      "card": {
-        "filename": "stylist-portrait-900x1350.jpg",
-        "width": 900,
-        "height": 1350
-      },
-      "og": {
-        "filename": "stylist-portrait-1200x630.jpg",
-        "width": 1200,
-        "height": 630
-      }
-    }
-  },
-  "salon-styling.jpg": {
-    "id": 30,
-    "alt": "Professional stylist blow-drying a client’s long brown hair in a luxury salon",
-    "width": 1024,
-    "height": 1536,
-    "focalX": 55,
-    "focalY": 30,
-    "sizes": {
-      "thumbnail": {
-        "filename": "salon-styling-400x600.jpg",
-        "width": 400,
-        "height": 600
-      },
-      "card": {
-        "filename": "salon-styling-900x1350.jpg",
-        "width": 900,
-        "height": 1350
-      },
-      "og": {
-        "filename": "salon-styling-1200x630.jpg",
-        "width": 1200,
-        "height": 630
-      }
-    }
-  },
   "glossy-hair.jpg": {
     "id": 31,
     "alt": "Close-up of a model with long, glossy, flowing brown hair",
@@ -711,26 +661,6 @@
         "filename": "glossy-hair-1200x630.jpg",
         "width": 1200,
         "height": 630
-      }
-    }
-  },
-  "blonde-silky-hair.jpg": {
-    "id": 32,
-    "alt": "Close-up of sleek, glossy platinum blonde hair falling across a model’s face",
-    "width": 1170,
-    "height": 602,
-    "focalX": 50,
-    "focalY": 50,
-    "sizes": {
-      "thumbnail": {
-        "filename": "blonde-silky-hair-400x206.jpg",
-        "width": 400,
-        "height": 206
-      },
-      "card": {
-        "filename": "blonde-silky-hair-900x463.jpg",
-        "width": 900,
-        "height": 463
       }
     }
   },
@@ -779,57 +709,6 @@
       },
       "og": {
         "filename": "pro-liss-poster-1200x630.jpg",
-        "width": 1200,
-        "height": 630
-      }
-    }
-  },
-  "pro-liss-bottle.jpg": {
-    "id": 35,
-    "alt": "Brazilian Pro Liss Hair Treatment 1000 ml bottle",
-    "width": 603,
-    "height": 1050,
-    "focalX": 50,
-    "focalY": 50,
-    "sizes": {
-      "thumbnail": {
-        "filename": "pro-liss-bottle-400x697.jpg",
-        "width": 400,
-        "height": 697
-      },
-      "og": {
-        "filename": "pro-liss-bottle-1200x630.jpg",
-        "width": 1200,
-        "height": 630
-      }
-    }
-  },
-  "pro-liss-video.mp4": {
-    "id": 36,
-    "alt": "Brazilian Pro Liss Hair Treatment in the salon: before and after smoothing, then the product",
-    "mimeType": "video/mp4",
-    "sizes": {}
-  },
-  "blonde-elevation.jpg": {
-    "id": 37,
-    "alt": "Blonde Elevation 9+ Levels of Lift premium violet lightening powder, 500 g tub, with violet powder",
-    "width": 1050,
-    "height": 1498,
-    "focalX": 50,
-    "focalY": 50,
-    "sizes": {
-      "thumbnail": {
-        "filename": "blonde-elevation-400x571.jpg",
-        "width": 400,
-        "height": 571
-      },
-      "card": {
-        "filename": "blonde-elevation-900x1284.jpg",
-        "width": 900,
-        "height": 1284
-      },
-      "og": {
-        "filename": "blonde-elevation-1200x630.jpg",
         "width": 1200,
         "height": 630
       }
@@ -915,6 +794,44 @@
     "alt": "Blonde Elevation 9+ Levels of Lift premium violet lightening powder, 400 g tub, photographed outdoors",
     "width": 900,
     "height": 1600,
-    "sizes": {}
+    "sizes": {
+      "thumbnail": {
+        "filename": "blonde-elevation-400g-400x711.jpg",
+        "width": 400,
+        "height": 711
+      },
+      "og": {
+        "filename": "blonde-elevation-400g-1200x630.jpg",
+        "width": 1200,
+        "height": 630
+      }
+    },
+    "focalX": 50,
+    "focalY": 50
+  },
+  "pro-liss-poster-home.jpg": {
+    "id": 42,
+    "alt": "Brazilian Pro Liss Hair Treatment: model with long, glossy straight brown hair beside the 1000 ml bottle",
+    "width": 1024,
+    "height": 1536,
+    "focalX": 50,
+    "focalY": 50,
+    "sizes": {
+      "thumbnail": {
+        "filename": "pro-liss-poster-home-400x600.jpg",
+        "width": 400,
+        "height": 600
+      },
+      "card": {
+        "filename": "pro-liss-poster-home-900x1350.jpg",
+        "width": 900,
+        "height": 1350
+      },
+      "og": {
+        "filename": "pro-liss-poster-home-1200x630.jpg",
+        "width": 1200,
+        "height": 630
+      }
+    }
   }
 }
