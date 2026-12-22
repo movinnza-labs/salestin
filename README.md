@@ -105,8 +105,9 @@ Vercel, a VPS or Docker. All pages are pre-built; only the two enquiry forms run
 ### Railway (kept cheap)
 
 The `Dockerfile` follows *Reducing Railway Billing* (Movinnza, Oct 2026): `node:22-slim`, multi-stage, only the
-Next.js **standalone** server in the image, non-root user, `MALLOC_ARENA_MAX=2`. `next.config.ts` uses WebP only,
-1-year image caching and fewer image sizes. `railway.json`: Dockerfile builder, 1 replica, healthcheck
+Next.js **standalone** server in the image, non-root user, `MALLOC_ARENA_MAX=2`. Images in `public/media` are
+served as-is (`images.unoptimized`), so the server never spends CPU resizing them; prepare new photos at web size
+(about 900–1200 px wide) before adding them. `railway.json`: Dockerfile builder, 1 replica, healthcheck
 `/robots.txt`, sleep off.
 
 1. Create a Railway project with one service from this GitHub repo (no database or volume needed).

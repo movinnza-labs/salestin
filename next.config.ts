@@ -10,14 +10,15 @@ const nextConfig: NextConfig = {
   // Hosts that run `next start` themselves, such as Hostinger, need the normal build.
   output: process.env.BUILD_STANDALONE === 'true' ? 'standalone' : undefined,
   images: {
+    // The photos in public/media are already prepared at web sizes, so they are served as-is.
+    // On-the-fly resizing failed on shared hosting (Hostinger): some sizes returned 404 and the
+    // CDN kept serving the broken copy. Serving the files directly also avoids recompressing them.
+    unoptimized: true,
     localPatterns: [
       {
         pathname: '/media/**',
       },
     ],
-    formats: ['image/webp'], // AVIF is much heavier to generate
-    minimumCacheTTL: 31536000, // generate each image size once
-    deviceSizes: [640, 750, 828, 1080, 1200, 1920], // no 2048 / 3840 variants
   },
   experimental: {
     cpus: 4, // limits build workers
